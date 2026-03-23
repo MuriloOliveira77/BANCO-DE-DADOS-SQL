@@ -5,7 +5,7 @@ Banco de dados relacional para gerenciamento de projetos, sprints, tarefas e bug
 - MySQL
 
 ## Diagrama Relacional
-![Modelo Relacional](modelo-relacional.png)
+![Modelo Relacional](diagrama-relacional.png)
 
 ## Estrutura
 - `schema.sql` — criação das tabelas
